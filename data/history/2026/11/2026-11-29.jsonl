@@ -7,3 +7,10 @@
 {"commit_id": 838, "timestamp_utc": "2026-11-29T11:03:10.761107+00:00", "operation": "PRICE_DELTA", "offer_id": "vast_59869102", "provider": "Vast.ai", "gpu_model": "RTX 4090", "old_price": 0.4703, "new_price": 0.4571}
 {"commit_id": 839, "timestamp_utc": "2026-11-29T11:03:10.761107+00:00", "operation": "NEW_OFFER", "offer_id": "vast_61174497", "provider": "Vast.ai", "gpu_model": "RTX 4090", "price_per_gpu_hour": 0.4593}
 {"commit_id": 840, "timestamp_utc": "2026-11-29T11:03:10.761107+00:00", "operation": "NEW_OFFER", "offer_id": "vast_59284724", "provider": "Vast.ai", "gpu_model": "A100 SXM 80GB", "price_per_gpu_hour": 1.1111}
+{"commit_id": 841, "timestamp_utc": "2026-11-29T19:19:12.594280+00:00", "operation": "NEW_OFFER", "offer_id": "vast_61212479", "provider": "Vast.ai", "gpu_model": "RTX 4090", "price_per_gpu_hour": 0.4056}
+{"commit_id": 842, "timestamp_utc": "2026-11-29T19:19:12.594280+00:00", "operation": "NEW_OFFER", "offer_id": "vast_60740470", "provider": "Vast.ai", "gpu_model": "RTX 4090", "price_per_gpu_hour": 0.4326}
+{"commit_id": 843, "timestamp_utc": "2026-11-29T19:19:12.594280+00:00", "operation": "NEW_OFFER", "offer_id": "vast_54173475", "provider": "Vast.ai", "gpu_model": "RTX 4090", "price_per_gpu_hour": 0.4411}
+{"commit_id": 844, "timestamp_utc": "2026-11-29T19:19:12.594280+00:00", "operation": "NEW_OFFER", "offer_id": "vast_62796167", "provider": "Vast.ai", "gpu_model": "RTX 3090", "price_per_gpu_hour": 0.1907}
+{"commit_id": 845, "timestamp_utc": "2026-11-29T19:19:12.594280+00:00", "operation": "PRICE_DELTA", "offer_id": "vast_50597583", "provider": "Vast.ai", "gpu_model": "RTX 4090", "old_price": 0.4822, "new_price": 0.4689}
+{"commit_id": 846, "timestamp_utc": "2026-11-29T19:19:12.594280+00:00", "operation": "NEW_OFFER", "offer_id": "vast_62359833", "provider": "Vast.ai", "gpu_model": "RTX 4090", "price_per_gpu_hour": 0.6037}
+{"commit_id": 847, "timestamp_utc": "2026-11-29T19:19:12.594280+00:00", "operation": "NEW_OFFER", "offer_id": "vast_62359858", "provider": "Vast.ai", "gpu_model": "RTX 4090", "price_per_gpu_hour": 0.6074}
