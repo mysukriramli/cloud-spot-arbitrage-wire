@@ -5,3 +5,10 @@
 {"commit_id": 971, "timestamp_utc": "2026-12-17T02:52:21.918897+00:00", "operation": "NEW_OFFER", "offer_id": "vast_41555525", "provider": "Vast.ai", "gpu_model": "H100 SXM", "price_per_gpu_hour": 2.8685}
 {"commit_id": 972, "timestamp_utc": "2026-12-17T02:52:21.918897+00:00", "operation": "NEW_OFFER", "offer_id": "vast_41555527", "provider": "Vast.ai", "gpu_model": "H100 SXM", "price_per_gpu_hour": 2.8704}
 {"commit_id": 973, "timestamp_utc": "2026-12-17T02:52:21.918897+00:00", "operation": "NEW_OFFER", "offer_id": "vast_41555531", "provider": "Vast.ai", "gpu_model": "H100 SXM", "price_per_gpu_hour": 2.8742}
+{"commit_id": 974, "timestamp_utc": "2026-12-17T09:31:12.753432+00:00", "operation": "NEW_OFFER", "offer_id": "vast_64435567", "provider": "Vast.ai", "gpu_model": "RTX 4090", "price_per_gpu_hour": 0.3389}
+{"commit_id": 975, "timestamp_utc": "2026-12-17T09:31:12.753432+00:00", "operation": "NEW_OFFER", "offer_id": "vast_64910274", "provider": "Vast.ai", "gpu_model": "RTX 3090", "price_per_gpu_hour": 0.1696}
+{"commit_id": 976, "timestamp_utc": "2026-12-17T09:31:12.753432+00:00", "operation": "NEW_OFFER", "offer_id": "vast_61199040", "provider": "Vast.ai", "gpu_model": "RTX 4090", "price_per_gpu_hour": 0.4326}
+{"commit_id": 977, "timestamp_utc": "2026-12-17T09:31:12.753432+00:00", "operation": "NEW_OFFER", "offer_id": "vast_62112034", "provider": "Vast.ai", "gpu_model": "RTX 4090", "price_per_gpu_hour": 0.4445}
+{"commit_id": 978, "timestamp_utc": "2026-12-17T09:31:12.753432+00:00", "operation": "PRICE_DELTA", "offer_id": "vast_60870900", "provider": "Vast.ai", "gpu_model": "RTX 4090", "old_price": 0.4689, "new_price": 0.4556}
+{"commit_id": 979, "timestamp_utc": "2026-12-17T09:31:12.753432+00:00", "operation": "PRICE_DELTA", "offer_id": "vast_58944283", "provider": "Vast.ai", "gpu_model": "RTX 4090", "old_price": 0.6074, "new_price": 0.4741}
+{"commit_id": 980, "timestamp_utc": "2026-12-17T09:31:12.753432+00:00", "operation": "NEW_OFFER", "offer_id": "vast_65719258", "provider": "Vast.ai", "gpu_model": "H100 SXM", "price_per_gpu_hour": 3.0022}
