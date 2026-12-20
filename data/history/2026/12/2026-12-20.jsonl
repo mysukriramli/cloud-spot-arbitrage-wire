@@ -1,0 +1,2 @@
+{"commit_id": 1044, "timestamp_utc": "2026-12-20T01:57:42.386174+00:00", "operation": "NEW_OFFER", "offer_id": "vast_66412345", "provider": "Vast.ai", "gpu_model": "RTX 4090", "price_per_gpu_hour": 0.4143}
+{"commit_id": 1045, "timestamp_utc": "2026-12-20T01:57:42.386174+00:00", "operation": "PRICE_DELTA", "offer_id": "vast_56436616", "provider": "Vast.ai", "gpu_model": "RTX 4090", "old_price": 0.6741, "new_price": 0.6074}
