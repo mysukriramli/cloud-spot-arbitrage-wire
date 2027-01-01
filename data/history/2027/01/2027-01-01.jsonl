@@ -1,3 +1,8 @@
 {"commit_id": 1208, "timestamp_utc": "2027-01-01T02:01:52.935535+00:00", "operation": "NEW_OFFER", "offer_id": "vast_65227302", "provider": "Vast.ai", "gpu_model": "RTX 4090", "price_per_gpu_hour": 0.4217}
 {"commit_id": 1209, "timestamp_utc": "2027-01-01T09:51:16.012070+00:00", "operation": "NEW_OFFER", "offer_id": "vast_65379832", "provider": "Vast.ai", "gpu_model": "RTX 4090", "price_per_gpu_hour": 0.4152}
 {"commit_id": 1210, "timestamp_utc": "2027-01-01T09:51:16.012070+00:00", "operation": "NEW_OFFER", "offer_id": "vast_69360385", "provider": "Vast.ai", "gpu_model": "H100 SXM", "price_per_gpu_hour": 2.7889}
+{"commit_id": 1211, "timestamp_utc": "2027-01-01T18:01:52.308101+00:00", "operation": "NEW_OFFER", "offer_id": "vast_69420846", "provider": "Vast.ai", "gpu_model": "A100 SXM 80GB", "price_per_gpu_hour": 0.4815}
+{"commit_id": 1212, "timestamp_utc": "2027-01-01T18:01:52.308101+00:00", "operation": "NEW_OFFER", "offer_id": "vast_68289544", "provider": "Vast.ai", "gpu_model": "RTX 3090", "price_per_gpu_hour": 0.1648}
+{"commit_id": 1213, "timestamp_utc": "2027-01-01T18:01:52.308101+00:00", "operation": "NEW_OFFER", "offer_id": "vast_68289537", "provider": "Vast.ai", "gpu_model": "RTX 3090", "price_per_gpu_hour": 0.1696}
+{"commit_id": 1214, "timestamp_utc": "2027-01-01T18:01:52.308101+00:00", "operation": "NEW_OFFER", "offer_id": "vast_65383064", "provider": "Vast.ai", "gpu_model": "RTX 4090", "price_per_gpu_hour": 0.417}
+{"commit_id": 1215, "timestamp_utc": "2027-01-01T18:01:52.308101+00:00", "operation": "NEW_OFFER", "offer_id": "vast_64293841", "provider": "Vast.ai", "gpu_model": "RTX 4090", "price_per_gpu_hour": 0.4676}
